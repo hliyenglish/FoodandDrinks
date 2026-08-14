@@ -1,0 +1,22 @@
+[
+  {"word": "roasted", "cat": "adj", "ipa": "ˈroʊstɪd", "vi": "được rang", "eng": "Cooked by prolonged exposure to heat in an oven or over a fire.", "icon": "🔥"},
+  {"word": "frothy", "cat": "adj", "ipa": "ˈfrɔːθi", "vi": "có bọt", "eng": "Full of or covered with a mass of small bubbles.", "icon": "☁️"},
+  {"word": "strong", "cat": "adj", "ipa": "strɔːŋ", "vi": "đậm (cà phê)", "eng": "Having a very intense flavor or odor.", "icon": "💪"},
+  {"word": "weak", "cat": "adj", "ipa": "wiːk", "vi": "nhạt (cà phê)", "eng": "Lacking intensity or flavor; dilute.", "icon": "💧"},
+  {"word": "piping-hot", "cat": "adj", "ipa": "ˈpaɪpɪŋ hɑːt", "vi": "nóng hổi", "eng": "(Of food or water) very hot.", "icon": "🔥"},
+  {"word": "aromatic", "cat": "adj", "ipa": "ˌærəˈmætɪk", "vi": "thơm", "eng": "Having a pleasant and distinctive smell.", "icon": "👃"},
+  {"word": "iced", "cat": "adj", "ipa": "aɪst", "vi": "có đá", "eng": "Served very cold or with ice.", "icon": "🧊"},
+  {"word": "decaffeinated", "cat": "adj", "ipa": "diːˈkæfɪneɪtɪd", "vi": "đã khử caffein", "eng": "Having had most or all of the caffeine removed.", "icon": "🚫"},
+  {"word": "creamy", "cat": "adj", "ipa": "ˈkriːmi", "vi": "béo ngậy", "eng": "Resembling or containing cream.", "icon": "🥛"},
+  {"word": "robust", "cat": "adj", "ipa": "roʊˈbʌst", "vi": "đậm đà (hương vị)", "eng": "Strong and rich in flavor or smell.", "icon": "☕"},
+  {"word": "dark", "cat": "adj", "ipa": "dɑːrk", "vi": "đậm màu/rang kỹ", "eng": "(Of coffee) roasted for a long time, giving a strong flavor and dark color.", "icon": "🌑"},
+  {"word": "light", "cat": "adj", "ipa": "laɪt", "vi": "nhạt màu/rang sơ", "eng": "(Of coffee) roasted for a short time, giving a milder flavor.", "icon": "🌕"},
+  {"word": "sugary", "cat": "adj", "ipa": "ˈʃʊɡəri", "vi": "nhiều đường", "eng": "Containing much sugar.", "icon": "🍭"},
+  {"word": "lukewarm", "cat": "adj", "ipa": "ˈluːkwɔːrm", "vi": "âm ấm", "eng": "Only slightly warm.", "icon": "🌡️"},
+  {"word": "refreshing", "cat": "adj", "ipa": "rɪˈfreʃɪŋ", "vi": "sảng khoái", "eng": "Serving to refresh or reinvigorate someone.", "icon": "🍃"},
+  {"word": "blended", "cat": "adj", "ipa": "ˈblendɪd", "vi": "được xay nhuyễn", "eng": "Mixed together so as to form a single substance, typically using a blender.", "icon": "🌪️"},
+  {"word": "artisan", "cat": "adj", "ipa": "ˈɑːrtɪzn", "vi": "thủ công", "eng": "Produced in limited quantities by an artisan through traditional methods.", "icon": "🎨"},
+  {"word": "steaming", "cat": "adj", "ipa": "ˈstiːmɪŋ", "vi": "bốc khói", "eng": "Giving off steam because of being very hot.", "icon": "♨️"},
+  {"word": "caffeinated", "cat": "adj", "ipa": "ˈkæfɪneɪtɪd", "vi": "có caffein", "eng": "Containing caffeine.", "icon": "⚡"},
+  {"word": "milky", "cat": "adj", "ipa": "ˈmɪlki", "vi": "nhiều sữa", "eng": "Containing a large proportion of milk.", "icon": "🥛"}
+]

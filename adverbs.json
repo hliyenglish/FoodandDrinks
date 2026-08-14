@@ -1,0 +1,22 @@
+[
+  {"word": "slowly", "cat": "adv", "ipa": "ˈsloʊli", "vi": "một cách chậm rãi", "eng": "At a slow speed; not quickly.", "icon": "🐢"},
+  {"word": "quickly", "cat": "adv", "ipa": "ˈkwɪkli", "vi": "một cách nhanh chóng", "eng": "At a fast speed; rapidly.", "icon": "🐇"},
+  {"word": "gently", "cat": "adv", "ipa": "ˈdʒentli", "vi": "nhẹ nhàng", "eng": "With a mild, kind, or tender manner.", "icon": "🪶"},
+  {"word": "carefully", "cat": "adv", "ipa": "ˈkerfəli", "vi": "cẩn thận", "eng": "In a way that deliberately avoids harm or errors; cautiously.", "icon": "🧐"},
+  {"word": "evenly", "cat": "adv", "ipa": "ˈiːvnli", "vi": "đều đặn", "eng": "In equal numbers, amounts, or values.", "icon": "⚖️"},
+  {"word": "thoroughly", "cat": "adv", "ipa": "ˈθɜːroʊli", "vi": "kỹ lưỡng", "eng": "In a thorough manner.", "icon": "🔍"},
+  {"word": "lightly", "cat": "adv", "ipa": "ˈlaɪtli", "vi": "nhẹ", "eng": "With little weight or force.", "icon": "🍃"},
+  {"word": "heavily", "cat": "adv", "ipa": "ˈhevɪli", "vi": "nặng", "eng": "To a great degree; in large amounts.", "icon": "🏋️"},
+  {"word": "constantly", "cat": "adv", "ipa": "ˈkɑːnstəntli", "vi": "liên tục", "eng": "Continuously over a period of time; always.", "icon": "🔄"},
+  {"word": "occasionally", "cat": "adv", "ipa": "əˈkeɪʒnəli", "vi": "thỉnh thoảng", "eng": "At infrequent or irregular intervals; now and then.", "icon": "⏱️"},
+  {"word": "rarely", "cat": "adv", "ipa": "ˈrerli", "vi": "hiếm khi", "eng": "Not often; seldom.", "icon": "📅"},
+  {"word": "frequently", "cat": "adv", "ipa": "ˈfriːkwəntli", "vi": "thường xuyên", "eng": "Regularly or habitually; often.", "icon": "🔁"},
+  {"word": "well", "cat": "adv", "ipa": "wel", "vi": "tốt", "eng": "In a good or satisfactory way.", "icon": "👍"},
+  {"word": "badly", "cat": "adv", "ipa": "ˈbædli", "vi": "tồi", "eng": "In an unsatisfactory, inadequate, or unsuccessful way.", "icon": "👎"},
+  {"word": "deliciously", "cat": "adv", "ipa": "dɪˈlɪʃəsli", "vi": "một cách ngon lành", "eng": "In a way that is highly pleasant to the taste.", "icon": "🤤"},
+  {"word": "beautifully", "cat": "adv", "ipa": "ˈbjuːtɪfli", "vi": "một cách đẹp đẽ", "eng": "In a way that is pleasing to the senses or mind aesthetically.", "icon": "✨"},
+  {"word": "perfectly", "cat": "adv", "ipa": "ˈpɜːrfɪktli", "vi": "một cách hoàn hảo", "eng": "In a manner or way that could not be better.", "icon": "💯"},
+  {"word": "freshly", "cat": "adv", "ipa": "ˈfreʃli", "vi": "mới", "eng": "Recently.", "icon": "🆕"},
+  {"word": "sweetly", "cat": "adv", "ipa": "ˈswiːtli", "vi": "ngọt ngào", "eng": "In a generally pleasing or endearing way.", "icon": "🍯"},
+  {"word": "healthily", "cat": "adv", "ipa": "ˈhelθɪli", "vi": "lành mạnh", "eng": "In a way that promotes or indicates good health.", "icon": "🏃"}
+]

@@ -1,0 +1,22 @@
+[
+  {"word": "espresso", "cat": "noun", "ipa": "eˈspresoʊ", "vi": "cà phê espresso", "eng": "A strong black coffee made by forcing steam through ground coffee beans.", "icon": "☕"},
+  {"word": "latte", "cat": "noun", "ipa": "ˈlɑːteɪ", "vi": "cà phê latte", "eng": "A drink made with espresso and hot steamed milk.", "icon": "☕"},
+  {"word": "cappuccino", "cat": "noun", "ipa": "ˌkæpʊˈtʃiːnoʊ", "vi": "cà phê cappuccino", "eng": "Coffee made with espresso and milk that has been frothed up with pressurized steam.", "icon": "☕"},
+  {"word": "barista", "cat": "noun", "ipa": "bəˈriːstə", "vi": "nhân viên pha chế", "eng": "A person whose job involves preparing and serving different types of coffee.", "icon": "🧑‍🍳"},
+  {"word": "bean", "cat": "noun", "ipa": "biːn", "vi": "hạt (cà phê)", "eng": "The seed of the coffee plant, from which coffee is made.", "icon": "🫘"},
+  {"word": "grinder", "cat": "noun", "ipa": "ˈɡraɪndər", "vi": "máy xay", "eng": "A machine used for grinding coffee beans.", "icon": "⚙️"},
+  {"word": "mug", "cat": "noun", "ipa": "mʌɡ", "vi": "cốc lớn", "eng": "A large cup, typically cylindrical with a handle and used without a saucer.", "icon": "🍺"},
+  {"word": "pastry", "cat": "noun", "ipa": "ˈpeɪstri", "vi": "bánh ngọt (nướng)", "eng": "A dough of flour, fat, and water, used as a base and covering in baked dishes.", "icon": "🥐"},
+  {"word": "croissant", "cat": "noun", "ipa": "krwɑːˈsɑ̃ː", "vi": "bánh sừng bò", "eng": "A French crescent-shaped roll made of sweet flaky pastry.", "icon": "🥐"},
+  {"word": "muffin", "cat": "noun", "ipa": "ˈmʌfɪn", "vi": "bánh xốp nhỏ", "eng": "A small domed spongy cake made with eggs and baking powder.", "icon": "🧁"},
+  {"word": "syrup", "cat": "noun", "ipa": "ˈsɪrəp", "vi": "si rô", "eng": "A thick sweet liquid made by dissolving sugar in boiling water, often used for flavoring.", "icon": "🍯"},
+  {"word": "foam", "cat": "noun", "ipa": "foʊm", "vi": "bọt (sữa)", "eng": "A mass of small bubbles formed on or in liquid.", "icon": "☁️"},
+  {"word": "caffeine", "cat": "noun", "ipa": "kæˈfiːn", "vi": "caffein", "eng": "An alkaloid compound which is a stimulant of the central nervous system.", "icon": "⚡"},
+  {"word": "brew", "cat": "noun", "ipa": "bruː", "vi": "mẻ (cà phê/trà)", "eng": "A portion of a beverage made by boiling or steeping.", "icon": "🫖"},
+  {"word": "filter", "cat": "noun", "ipa": "ˈfɪltər", "vi": "màng lọc", "eng": "A porous device for removing impurities or solid particles from a liquid.", "icon": "🕸️"},
+  {"word": "decaf", "cat": "noun", "ipa": "ˈdiːkæf", "vi": "cà phê không caffein", "eng": "Coffee with the caffeine removed.", "icon": "🚫"},
+  {"word": "macchiato", "cat": "noun", "ipa": "ˌmɑːkiˈɑːtoʊ", "vi": "cà phê macchiato", "eng": "Espresso coffee with a dash of frothy steamed milk.", "icon": "☕"},
+  {"word": "mocha", "cat": "noun", "ipa": "ˈmoʊkə", "vi": "cà phê mocha", "eng": "A coffee flavored with chocolate.", "icon": "🍫"},
+  {"word": "roaster", "cat": "noun", "ipa": "ˈroʊstər", "vi": "máy rang (hoặc người rang)", "eng": "An apparatus for roasting coffee beans.", "icon": "🔥"},
+  {"word": "saucer", "cat": "noun", "ipa": "ˈsɔːsər", "vi": "đĩa đệm ly", "eng": "A shallow dish, typically having a circular indentation in the center, on which a cup is placed.", "icon": "🍽️"}
+]

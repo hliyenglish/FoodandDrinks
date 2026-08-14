@@ -1,0 +1,22 @@
+[
+  {"word": "brew", "cat": "verb", "ipa": "bruː", "vi": "pha (trà, cà phê)", "eng": "Make (tea or coffee) by mixing it with hot water.", "icon": "🫖"},
+  {"word": "grind", "cat": "verb", "ipa": "ɡraɪnd", "vi": "xay", "eng": "Reduce (something) to small particles or powder by crushing it.", "icon": "⚙️"},
+  {"word": "froth", "cat": "verb", "ipa": "frɔːθ", "vi": "tạo bọt", "eng": "Form or contain a mass of small bubbles.", "icon": "☁️"},
+  {"word": "spill", "cat": "verb", "ipa": "spɪl", "vi": "làm tràn", "eng": "Cause or allow (liquid) to flow over the edge of its container, especially unintentionally.", "icon": "💦"},
+  {"word": "pay", "cat": "verb", "ipa": "peɪ", "vi": "thanh toán", "eng": "Give (someone) money that is due for work done, goods received, or a debt incurred.", "icon": "💳"},
+  {"word": "tip", "cat": "verb", "ipa": "tɪp", "vi": "cho tiền bo", "eng": "Give a small sum of money to (someone) as a reward for a service.", "icon": "💵"},
+  {"word": "extract", "cat": "verb", "ipa": "ɪkˈstrækt", "vi": "chiết xuất", "eng": "Remove or take out, especially by effort or force.", "icon": "⚗️"},
+  {"word": "tamp", "cat": "verb", "ipa": "tæmp", "vi": "nén (cà phê)", "eng": "Ram or pack (a substance) down or into something firmly.", "icon": "🔨"},
+  {"word": "scald", "cat": "verb", "ipa": "skɔːld", "vi": "làm bỏng (hoặc hâm nóng già)", "eng": "Injure with very hot liquid or steam; heat milk to near boiling point.", "icon": "🔥"},
+  {"word": "dilute", "cat": "verb", "ipa": "daɪˈluːt", "vi": "pha loãng", "eng": "Make (a liquid) thinner or weaker by adding water or another solvent.", "icon": "💧"},
+  {"word": "sweeten", "cat": "verb", "ipa": "ˈswiːtn", "vi": "làm ngọt", "eng": "Make (food or drink) sweet or sweeter.", "icon": "🍬"},
+  {"word": "refill", "cat": "verb", "ipa": "ˌriːˈfɪl", "vi": "làm đầy lại", "eng": "Fill (a container) again.", "icon": "🔁"},
+  {"word": "sip", "cat": "verb", "ipa": "sɪp", "vi": "nhấp ngụm", "eng": "Drink (something) by taking small mouthfuls.", "icon": "☕"},
+  {"word": "steep", "cat": "verb", "ipa": "stiːp", "vi": "ngâm (trà/cà phê)", "eng": "Soak (food or tea) in water or other liquid so as to extract its flavor or to soften it.", "icon": "🍵"},
+  {"word": "filter", "cat": "verb", "ipa": "ˈfɪltər", "vi": "lọc", "eng": "Pass (a liquid, gas, light, or sound) through a device to remove unwanted material.", "icon": "🕸️"},
+  {"word": "pour", "cat": "verb", "ipa": "pɔːr", "vi": "rót", "eng": "Flow rapidly in a steady stream, or cause (something) to do so.", "icon": "🫗"},
+  {"word": "stir", "cat": "verb", "ipa": "stɜːr", "vi": "khuấy", "eng": "Move a spoon or other implement around in (a liquid or other substance) in order to mix it thoroughly.", "icon": "🥄"},
+  {"word": "serve", "cat": "verb", "ipa": "sɜːrv", "vi": "phục vụ", "eng": "Present (food or drink) to someone.", "icon": "💁"},
+  {"word": "order", "cat": "verb", "ipa": "ˈɔːrdər", "vi": "gọi món", "eng": "Request (something) to be made, supplied, or served.", "icon": "📝"},
+  {"word": "roast", "cat": "verb", "ipa": "roʊst", "vi": "rang (cà phê)", "eng": "Cook (food, especially meat or coffee beans) by prolonged exposure to heat.", "icon": "🔥"}
+]
